@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy / Datenschutzerklärung — Lager App</title>
+  <style>
+    :root {
+      color-scheme: dark light;
+      --bg: #0b110e;
+      --surface: #121c17;
+      --border: #23382e;
+      --text: #e9f2ed;
+      --muted: #9eb3a8;
+      --accent: #10b981;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f5f7f6;
+        --surface: #ffffff;
+        --border: #dce4df;
+        --text: #101915;
+        --muted: #52635b;
+        --accent: #059669;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 32px 16px;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 28px 24px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.65rem; }
+    h2 { margin: 28px 0 10px; font-size: 1.25rem; color: var(--accent); border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    h3 { margin: 18px 0 6px; font-size: 1.02rem; }
+    .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 20px; }
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 4px;
+      border: 1px solid var(--accent);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+    ul { padding-left: 20px; margin: 8px 0; }
+    li { margin: 6px 0; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      padding: 1px 5px;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+    }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="badge">100% OFFLINE · NO INTERNET PERMISSION</div>
+    <h1>Privacy Policy / Datenschutzerklärung — Lager App</h1>
+    <p class="meta">
+      <strong>Package ID:</strong> <code>de.justin.lagerapp</code><br />
+      <strong>Developer / Entwickler:</strong> Justin Schubert<br />
+      <strong>Contact / Kontakt:</strong> <a href="mailto:justinschubert9@gmail.com">justinschubert9@gmail.com</a><br />
+      <strong>Last updated / Stand:</strong> December 11, 2026
+    </p>
+
+    <h2>Deutsch — Datenschutzerklärung</h2>
+    <p>
+      <strong>Lager App</strong> (<code>de.justin.lagerapp</code>) ist eine vollständig offline arbeitende
+      Lager- und Ersatzteilverwaltungs-App ohne Cloud-Anbindung und ohne Internet-Berechtigung.
+    </p>
+
+    <h3>1. Datenerhebung &amp; Netzwerkzugriff</h3>
+    <ul>
+      <li><strong>Keine Telemetrie, keine Analyse-SDKs, keine Werbung:</strong> Die App enthält weder Werbe- noch Tracking-Bibliotheken, Crash-Reporter oder externe Server-Verbindungen.</li>
+      <li><strong>Keine Internet-Berechtigung:</strong> <code>AndroidManifest.xml</code> entfernt <code>android.permission.INTERNET</code> und <code>android.permission.ACCESS_NETWORK_STATE</code>. Es werden keinerlei Bestands-, Nutzungs- oder Personendaten über das Netzwerk übertragen.</li>
+    </ul>
+
+    <h3>2. Kameraberechtigung (<code>android.permission.CAMERA</code>)</h3>
+    <ul>
+      <li>Der Kamerazugriff ist optional und wird nur beim Öffnen des Barcode-/QR-/Etiketten-Scanners, beim Lieferschein-Scan (<em>Wareneingang</em>) oder beim Aufnehmen von Artikelfotos genutzt.</li>
+      <li>Texterkennung (OCR) und Barcode-/QR-Erkennung laufen vollständig lokal auf dem Gerät über Offline-APIs von Google ML Kit.</li>
+      <li>Live-Kamerabilder werden ausschließlich im Arbeitsspeicher analysiert und direkt verworfen, sofern du nicht ausdrücklich ein Artikelfoto oder einen Lieferschein speicherst.</li>
+    </ul>
+
+    <h3>3. Lokale Speicherung, Exporte &amp; Backups</h3>
+    <ul>
+      <li>Alle Bestandsdaten (<code>lager_state.json</code>), Einstellungen (<code>settings.json</code>), Artikelfotos sowie exportierte <code>.xlsx</code>-, <code>.zip</code>- und <code>.pdf</code>-Dateien bleiben ausschließlich lokal auf deinem Gerät (im internen App-Speicher oder in einem von dir über Android SAF gewählten Ordner).</li>
+      <li>Dateien oder E-Mail-Entwürfe werden nur dann an andere Apps (z. B. Microsoft Outlook oder Dateimanager) übergeben, wenn du manuell einen Export, Druck-/Teilen-Vorgang oder E-Mail-Entwurf auslöst.</li>
+    </ul>
+
+    <h3>4. Datenlöschung</h3>
+    <ul>
+      <li>Einzelne Artikel, Fotos oder Lager lassen sich jederzeit löschen. Über <strong>Setup → Alle lokalen Daten zurücksetzen</strong> (oder durch Deinstallation der App) werden alle lokalen App-Daten vollständig entfernt.</li>
+    </ul>
+
+    <h3>5. Kontakt</h3>
+    <p>
+      Justin Schubert · E-Mail: <a href="mailto:justinschubert9@gmail.com">justinschubert9@gmail.com</a>
+    </p>
+
+    <h2>English — Privacy Policy</h2>
+    <p>
+      <strong>Lager App</strong> (<code>de.justin.lagerapp</code>) is a 100% offline warehouse &amp; spare-parts management
+      application with no cloud backend and no network access.
+    </p>
+
+    <h3>1. Data Collection &amp; Network Access</h3>
+    <ul>
+      <li><strong>Zero telemetry, analytics, or ads:</strong> The app contains no advertising SDKs, analytics trackers, crash reporters, or cloud backends.</li>
+      <li><strong>No Internet permission:</strong> <code>AndroidManifest.xml</code> removes <code>android.permission.INTERNET</code> and <code>android.permission.ACCESS_NETWORK_STATE</code>. The app never transmits inventory data, usage metrics, or personal information over the network.</li>
+    </ul>
+
+    <h3>2. Camera Permission (<code>android.permission.CAMERA</code>)</h3>
+    <ul>
+      <li>Camera access is optional and requested only when you open the barcode/QR/label scanner, scan delivery notes (<em>Wareneingang</em>), or capture item photos.</li>
+      <li>Optical character recognition (OCR) and barcode/QR scanning run locally on your device using Google ML Kit offline APIs.</li>
+      <li>Live camera frames are processed in memory and discarded immediately unless you explicitly capture and attach an item photo or delivery-note scan.</li>
+    </ul>
+
+    <h3>3. Local Storage &amp; Backups</h3>
+    <ul>
+      <li>All inventory data (<code>lager_state.json</code>), app preferences (<code>settings.json</code>), item photos, and exported <code>.xlsx</code> / <code>.zip</code> / <code>.pdf</code> files are stored strictly locally on your device (in private app storage or a user-selected folder via Android's Storage Access Framework).</li>
+      <li>Spreadsheets, PDFs, or <code>.zip</code> backups are only shared with external apps (such as Microsoft Outlook or file managers) when you manually initiate an export, share/print action, or email draft.</li>
+    </ul>
+
+    <h3>4. Data Deletion</h3>
+    <ul>
+      <li>You can delete individual items, photos, or entire warehouses at any time, or wipe all local app data inside <strong>Setup → Alle lokalen Daten zurücksetzen</strong> (or by uninstalling the app).</li>
+    </ul>
+
+    <h3>5. Privacy Contact</h3>
+    <p>
+      Justin Schubert · Email: <a href="mailto:justinschubert9@gmail.com">justinschubert9@gmail.com</a>
+    </p>
+  </main>
+</body>
+</html>
